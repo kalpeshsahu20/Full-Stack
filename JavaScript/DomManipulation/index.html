@@ -13,7 +13,15 @@
     <button id="courseButton">Submit</button>
     <script src="script.js"></script> -->
 
+  <script>
+        let heading = document.getElementById("heading");
+        let btn = document.getElementById("btn");
 
+        btn.addEventListener("click", function() {
+            heading.textContent = "Welcome to JavaScript DOM!";
+            heading.style.color = "blue";
+        });
+    </script>
 
     <div class="bulb" id="bulb1"></div>
     
