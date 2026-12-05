@@ -47,6 +47,27 @@ const products = [
 
 
 
+//parse
+let data = '{"name":"Rahul","age":21}';
+
+let obj = JSON.parse(data);
+
+console.log(obj.name);
+console.log(obj.age);
+
+
+
+let employee = {
+    name: "Amit",
+    salary: 30000,
+    skills: ["Java", "JavaScript", "HTML"]
+};
+
+console.log(employee.name);
+console.log(employee.salary);
+console.log(employee.skills[0]);
+console.log(employee.skills[1]);
+
 
 var studentname = "Kalpesh";
 var marks = 97;
